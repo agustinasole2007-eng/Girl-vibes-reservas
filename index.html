@@ -132,34 +132,4 @@
     </div>
 
     <button type="button" id="btnConfirmar">Confirmar y pedir turno por WhatsApp</button>
-    <div class="estado" id="estadoTxt">Consultando disponibilidad...</div>
-  </main>
-
-  <script>
-    const WHATSAPP_NUM = "5492974615859";
-    const SHEET_ID = "1tBsbPQt52rh-0WUgB5dALc9X-AoM0UI-MGvAXo2I6yk";
-    const SHEET_NAME = "Hoja 1";
-    const NOTIFY_WEBHOOK_URL = "";
-
-    const NOCTURNOS = new Set(["20:00", "21:45"]);
-    const HORARIOS_POR_DIA = {
-      1: ["08:00", "09:45", "11:30", "13:15", "15:00", "16:45", "18:30", "20:00", "21:45"],
-      2: ["08:00", "09:45", "11:30", "13:15", "15:00", "16:45", "18:30", "20:00", "21:45"],
-      3: ["08:00", "09:45", "11:30", "13:15", "15:00", "16:45", "18:30", "20:00", "21:45"],
-      4: ["08:00", "09:45", "20:00", "21:45"],
-      5: ["15:30", "16:45", "18:00", "20:00", "21:45"],
-      6: ["20:00", "21:45"],
-      0: ["20:00", "21:45"]
-    };
-
-    const HORARIOS_FIESTAS = {
-      "12-24": ["13:00", "15:00"],
-      "12-31": ["13:00", "15:00"]
-    };
-
-    const fechaEl = document.getElementById("fecha");
-    const horarioEl = document.getElementById("horario");
-    const servicioEl = document.getElementById("servicio");
-    const retiroEl = document.getElementById("retiro");
-    const pedreriaEl = document.getElementById("pedreria");
-    const
+    <div class="estado" id="estadoTxt">Consultando disponibilidad
