@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Girl Vibes Nails — Reservas</title>
+  <style>
+    :root {
+      --berry: #7A2E4D;
+      --rose: #C96B8C;
+      --blush: #FCE4EC;
+      --cream: #FDF7F9;
+      --text: #4A1D2F;
+      --border: #E5B8C8;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--cream); color: var(--text); padding: 20px; }
+    .card {
+      max-width: 520px; margin: 0 auto; background: #fff;
+      border: 1px solid var(--border); border-radius: 18px; padding: 24px;
+      box-shadow: 0 8px 24px rgba(122, 46, 77, 0.08);
+    }
+    h1 { margin: 0 0 4px; color: var(--berry); font-size: 1.5rem; }
+    .sub { margin: 0 0 18px; font-size: 0.9rem; color: #7D4E61; }
+    label { display: block; font-weight: 600; margin: 14px 0 6px; font-size: 0.92rem; }
+    select, input {
+      width: 100%; padding: 11px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; color: var(--text);
+    }
+    .check { display: flex; gap: 8px; align-items: center; margin-top: 10px; font-size: 0.92rem; }
+    .check input { width: auto; }
+    .notice {
+      margin-top: 14px; padding: 12px; border-radius: 12px;
+      background: var(--blush); border-left: 4px solid var(--berry); font-size: 0.88rem;
+      line-height: 1.4;
+    }
+    .summary {
+      margin-top: 16px; padding: 14px; border-radius: 12px;
+      background: var(--cream); border: 1px solid var(--border);
+    }
+    .summary div { display: flex; justify-content: space-between; margin: 5px 0; font-size: 0.95rem; }
+    .total-row { border-top: 1px solid var(--border); padding-top: 8px; margin-top: 8px !important; font-size: 1.05rem !important; }
+    button {
+      width: 100%; margin-top: 18px; padding: 13px; border: 0; border-radius: 12px;
+      background: var(--berry); color: #fff; font-weight: 700; font-size: 1rem; cursor: pointer;
+    }
+    button:hover { background: var(--rose); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Girl Vibes Nails</h1>
+    <p class="sub">El Patagónico 1435, Barrio Quirno Costa · Comodoro Rivadavia</p>
+
+    <label for="clienta">Tu nombre</label>
+    <input id="clienta" type="text" placeholder="Ej: Camila" />
+
+    <label for="servicio">Servicio</label>
+    <select id="servicio">
+      <option value="10000" data-name="Semipermanente">Semipermanente — $10.000</option>
+      <option value="13000" data-name="Kapping">Kapping — $13.000</option>
+      <option value="15000" data-name="Soft Gel">Soft Gel — $15.000</option>
+      <option value="18000" data-name="Poligel">Poligel — $18.000</option>
+      <option value="14000" data-name="Service de Poligel">Service de Poligel — $14.000</option>
+      <option value="25000" data-name="Promo 2x Soft Gel">Promo 2x Soft Gel — $25.000</option>
+      <option value="15000" data-name="Promo 2x Semi">Promo 2x Semi — $15.000</option>
+    </select>
+
+    <label for="horario">Día y horario</label>
+    <select id="horario">
+      <optgroup label="Lunes">
+        <option value="0" data-extra="Normal" data-slot="Lunes 08:00">Lunes 08:00</option>
+        <option value="0" data-extra="Normal" data-slot="Lunes 09:45">Lunes 09:45</option>
+        <option value="0" data-extra="Normal" data-slot="Lunes 15:00">Lunes 15:00</option>
+        <option value="0" data-extra="Normal" data-slot="Lunes 16:45">Lunes 16:45</option>
+        <option value="0" data-extra="Normal" data-slot="Lunes 18:30">Lunes 18:30</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Lunes 20:00 (Nocturno +$4.000)">Lunes 20:00 (Nocturno +$4.000)</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Lunes 21:45 (Nocturno +$4.000)">Lunes 21:45 (Nocturno +$4.000)</option>
+      </optgroup>
+
+      <optgroup label="Martes">
+        <option value="0" data-extra="Normal" data-slot="Martes 08:00">Martes 08:00</option>
+        <option value="0" data-extra="Normal" data-slot="Martes 09:45">Martes 09:45</option>
+        <option value="0" data-extra="Normal" data-slot="Martes 11:30">Martes 11:30</option>
+        <option value="0" data-extra="Normal" data-slot="Martes 13:15">Martes 13:15</option>
+        <option value="0" data-extra="Normal" data-slot="Martes 15:00">Martes 15:00</option>
+        <option value="0" data-extra="Normal" data-slot="Martes 18:30">Martes 18:30</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Martes 20:00 (Nocturno +$4.000)">Martes 20:00 (Nocturno +$4.000)</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Martes 21:45 (Nocturno +$4.000)">Martes 21:45 (Nocturno +$4.000)</option>
+      </optgroup>
+
+      <optgroup label="Miércoles">
+        <option value="0" data-extra="Normal" data-slot="Miércoles 08:00">Miércoles 08:00</option>
+        <option value="0" data-extra="Normal" data-slot="Miércoles 09:45">Miércoles 09:45</option>
+        <option value="0" data-extra="Normal" data-slot="Miércoles 11:30">Miércoles 11:30</option>
+        <option value="0" data-extra="Normal" data-slot="Miércoles 13:15">Miércoles 13:15</option>
+        <option value="0" data-extra="Normal" data-slot="Miércoles 15:00">Miércoles 15:00</option>
+        <option value="0" data-extra="Normal" data-slot="Miércoles 16:45">Miércoles 16:45</option>
+        <option value="0" data-extra="Normal" data-slot="Miércoles 18:30">Miércoles 18:30</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Miércoles 20:00 (Nocturno +$4.000)">Miércoles 20:00 (Nocturno +$4.000)</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Miércoles 21:45 (Nocturno +$4.000)">Miércoles 21:45 (Nocturno +$4.000)</option>
+      </optgroup>
+
+      <optgroup label="Viernes">
+        <option value="0" data-extra="Normal" data-slot="Viernes 15:30">Viernes 15:30</option>
+        <option value="0" data-extra="Normal" data-slot="Viernes 16:45">Viernes 16:45</option>
+        <option value="0" data-extra="Normal" data-slot="Viernes 18:00">Viernes 18:00</option>
+      </optgroup>
+
+      <optgroup label="Domingos (Nocturnos)">
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Domingo 20:00 (Nocturno +$4.000)">Domingo 20:00 (Nocturno +$4.000)</option>
+        <option value="4000" data-extra="Nocturno (+$4.000)" data-slot="Domingo 21:15 (Nocturno +$4.000)">Domingo 21:15 (Nocturno +$4.000)</option>
+      </optgroup>
+
+      <optgroup label="Especial Fiestas (24 y 31)">
+        <option value="5000" data-extra="Especial Fiestas (+$5.000)" data-slot="24 de Dic - 13:00 (Especial Fiestas +$5.000)">24 de Dic - 13:00 (Especial Fiestas +$5.000)</option>
+        <option value="5000" data-extra="Especial Fiestas (+$5.000)" data-slot="24 de Dic - 15:00 (Especial Fiestas +$5.000)">24 de Dic - 15:00 (Especial Fiestas +$5.000)</option>
+        <option value="5000" data-extra="Especial Fiestas (+$5.000)" data-slot="31 de Dic - 13:00 (Especial Fiestas +$5.000)">31 de Dic - 13:00 (Especial Fiestas +$5.000)</option>
+        <option value="5000" data-extra="Especial Fiestas (+$5.000)" data-slot="31 de Dic - 15:00 (Especial Fiestas +$5.000)">31 de Dic - 15:00 (Especial Fiestas +$5.000)</option>
+      </optgroup>
+    </select>
+
+    <label class="check">
+      <input id="retiro" type="checkbox" />
+      Retiro de trabajo propio de Girl Vibes (+$5.000)
+    </label>
+
+    <label class="check">
+      <input id="dijes" type="checkbox" />
+      Me interesa sumar pedrería o dijes (desde $4.000 a coordinar)
+    </label>
+
+    <div class="notice">
+      <strong>Información importante:</strong><br/>
+      • <strong>Fiestas (24 y 31):</strong> recargo de <strong>+$5.000</strong> ya incluido en el total. Tolerancia máxima de <strong>5 minutos</strong>.<br/>
+      • <strong>Turnos nocturnos (20:00 hs o más):</strong> recargo de <strong>+$4.000</strong>.<br/>
