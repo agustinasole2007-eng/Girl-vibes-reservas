@@ -230,11 +230,11 @@
         if (!res.ok || txt.trim().startsWith("<")) throw new Error("csv");
         bloqueados = txt.split(/\r?\n/).slice(1).filter(Boolean).map((line) => {
           const cols = parseCSVLine(line);
-          const rawH = (cols[1] || "").toUpperCase();
+          const rawH = (cols[2] || "").toUpperCase();
           return {
-            fecha: normFecha(cols[0] || ""),
-            horario: (rawH === "TODO" || !rawH) ? "TODO" : normHora(cols[1]),
-            estado: (cols[2] || "").toUpperCase()
+            fecha: normFecha(cols[1] || ""),
+            horario: (rawH === "TODO" || !rawH) ? "TODO" : normHora(cols[2]),
+            estado: (cols[3] || "").toUpperCase()
           };
         }).filter((r) => r.estado === "SEÑADO" || r.estado === "CERRADO");
         renderHoras();
